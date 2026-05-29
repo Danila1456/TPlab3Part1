@@ -1,0 +1,47 @@
+﻿@{
+    ViewBag.Title = "Результат";
+}
+
+<h2>Введённые данные об оборудовании</h2>
+
+<table border="1" cellpadding="10">
+    <tr>
+        <th>Поле</th>
+        <th>Значение</th>
+    </tr>
+    <tr>
+        <td>ID компьютера</td>
+        <td>@ViewBag.ComputerId</td>
+    </tr>
+    <tr>
+        <td>Название модели</td>
+        <td>@ViewBag.Name</td>
+    </tr>
+    <tr>
+        <td>Производитель</td>
+        <td>@ViewBag.Brand</td>
+    </tr>
+    <tr>
+        <td>Год выпуска</td>
+        <td>@ViewBag.Year</td>
+    </tr>
+    <tr>
+        <td>В наличии</td>
+        <td>@(ViewBag.IsAvailable ? "Да" : "Нет")</td>
+    </tr>
+    <tr>
+        <td>Процессор</td>
+        <td>@ViewBag.Processor</td>
+    </tr>
+    <tr>
+        <td>ОЗУ (ГБ)</td>
+        <td>@ViewBag.RAM</td>
+    </tr>
+    <tr>
+        <td>Накопитель (ГБ)</td>
+        <td>@ViewBag.Storage</td>
+    </tr>
+</table>
+
+<br />
+@Html.ActionLink("Вернуться к вводу", "MyIndex", "MyHome")

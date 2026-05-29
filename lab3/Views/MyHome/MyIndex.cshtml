@@ -1,0 +1,51 @@
+﻿@{
+    ViewBag.Title = "Ввод данных об оборудовании";
+}
+
+<h2>Ввод данных об оборудовании (Базы данных)</h2>
+
+@using (Html.BeginForm("MyIndex", "MyHome", FormMethod.Post))
+{
+    <div>
+        <label>ID компьютера (числовой, может быть null):</label>
+        @Html.TextBox("id", null, new { type = "number" })
+    </div>
+
+    <div>
+        <label>Название модели:</label>
+        @Html.TextBox("name")
+    </div>
+
+    <div>
+        <label>Производитель:</label>
+        @Html.TextBox("brand")
+    </div>
+
+    <div>
+        <label>Год выпуска:</label>
+        @Html.TextBox("year", null, new { type = "number" })
+    </div>
+
+    <div>
+        <label>В наличии:</label>
+        @Html.CheckBox("isAvailable")
+    </div>
+
+    <div>
+        <label>Процессор:</label>
+        @Html.TextBox("processor")
+    </div>
+
+    <div>
+        <label>ОЗУ (ГБ):</label>
+        @Html.TextBox("ram", null, new { type = "number", step = "1" })
+    </div>
+
+    <div>
+        <label>Накопитель (ГБ):</label>
+        @Html.TextBox("storage", null, new { type = "number", step = "1" })
+    </div>
+
+    <br />
+    <input type="submit" value="Отправить" />
+}
